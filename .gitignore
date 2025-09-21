@@ -1,0 +1,13 @@
+model.pkl
+pipeline.pkl
+pipeline.pk1
+main_old.csv
+input.csv
+output.csv
+input copy.csv
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+venv/
+.env/
+*.log
